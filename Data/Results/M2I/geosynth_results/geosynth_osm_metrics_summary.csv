@@ -1,0 +1,3 @@
+,PSNR_mean,PSNR_std,SSIM_mean,SSIM_std,LPIPS_mean,LPIPS_std,NIQE_mean,NIQE_std,SemanticConsistency_mean,SemanticConsistency_std,CLIPScore_mean,CLIPScore_std,BLIPSimilarity_mean,BLIPSimilarity_std,FID,valid_images,bad_images,fid_valid_images,psnr_fail,ssim_fail,lpips_fail,niqe_fail,clip_fail,blip_fail,fid_update_fail
+dataset_osm_50new,10.6097,2.4707,0.1861,0.0991,0.8164,0.0863,3.7404,0.7784,0.2639,0.0421,26.3936,4.2126,0.6659,0.0866,361.1997,50.0,0.0,50.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+dataset_earthsynth_50,12.8387,1.911,0.2425,0.0799,0.7125,0.0642,3.5993,0.8779,0.2649,0.0262,26.4885,2.622,0.7337,0.0605,266.459,50.0,0.0,50.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0

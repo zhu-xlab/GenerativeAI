@@ -1,0 +1,57 @@
+{
+  "lat": 5355680.0,
+  "lon": 642500.0,
+  "timestamp": "2021-06-01T00:00:00",
+  "class": "forest",
+  "scale": 4,
+  "s2_input_size": [
+    128,
+    128
+  ],
+  "s2_input_gsd_m": 10.0,
+  "s2_rgb_bands_0_based": [
+    3,
+    2,
+    1
+  ],
+  "s2_rgb_bands_name": [
+    "B4_red_665",
+    "B3_green_559",
+    "B2_blue_492"
+  ],
+  "rgb_source_gsd_m": 0.2,
+  "dataset_s2_gt_gsd_m": 2.5,
+  "dataset_s2_gt_size": [
+    512,
+    512
+  ],
+  "dataset_rgb_input_gsd_m": 1.0,
+  "dataset_rgb_input_size": [
+    128,
+    128
+  ],
+  "dataset_rgb_gt_gsd_m": 0.25,
+  "dataset_rgb_gt_size": [
+    512,
+    512
+  ],
+  "s2_row": 720,
+  "s2_col": 736,
+  "bounds": {
+    "left": 641860.0,
+    "bottom": 5355040.0,
+    "right": 643140.0,
+    "top": 5356320.0
+  },
+  "features": {
+    "ndvi": 0.8498564958572388,
+    "ndwi": -0.7455213665962219,
+    "ndbi": -0.37374162673950195,
+    "texture": 40.18287658691406,
+    "edge_density": 0.38409423828125,
+    "brightness": 0.40799273322610297,
+    "nir_mean": 3054.466064453125,
+    "red_mean": 229.57470703125
+  },
+  "selection_score": 1.1480650424957275
+}

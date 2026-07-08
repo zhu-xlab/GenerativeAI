@@ -1,0 +1,57 @@
+{
+  "lat": 5358720.0,
+  "lon": 640740.0,
+  "timestamp": "2021-06-01T00:00:00",
+  "class": "road",
+  "scale": 4,
+  "s2_input_size": [
+    128,
+    128
+  ],
+  "s2_input_gsd_m": 10.0,
+  "s2_rgb_bands_0_based": [
+    3,
+    2,
+    1
+  ],
+  "s2_rgb_bands_name": [
+    "B4_red_665",
+    "B3_green_559",
+    "B2_blue_492"
+  ],
+  "rgb_source_gsd_m": 0.2,
+  "dataset_s2_gt_gsd_m": 2.5,
+  "dataset_s2_gt_size": [
+    512,
+    512
+  ],
+  "dataset_rgb_input_gsd_m": 1.0,
+  "dataset_rgb_input_size": [
+    128,
+    128
+  ],
+  "dataset_rgb_gt_gsd_m": 0.25,
+  "dataset_rgb_gt_size": [
+    512,
+    512
+  ],
+  "s2_row": 416,
+  "s2_col": 560,
+  "bounds": {
+    "left": 640100.0,
+    "bottom": 5358080.0,
+    "right": 641380.0,
+    "top": 5359360.0
+  },
+  "features": {
+    "ndvi": 0.2898024916648865,
+    "ndwi": -0.3499072790145874,
+    "ndbi": 0.067149817943573,
+    "texture": 51.93165588378906,
+    "edge_density": 0.38201904296875,
+    "brightness": 0.35158452052696076,
+    "nir_mean": 1864.90869140625,
+    "red_mean": 989.0654296875
+  },
+  "selection_score": 0.6888125928944231
+}

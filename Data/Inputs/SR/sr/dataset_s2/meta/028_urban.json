@@ -1,0 +1,57 @@
+{
+  "lat": 5360480.0,
+  "lon": 639300.0,
+  "timestamp": "2021-06-01T00:00:00",
+  "class": "urban",
+  "scale": 4,
+  "s2_input_size": [
+    128,
+    128
+  ],
+  "s2_input_gsd_m": 10.0,
+  "s2_rgb_bands_0_based": [
+    3,
+    2,
+    1
+  ],
+  "s2_rgb_bands_name": [
+    "B4_red_665",
+    "B3_green_559",
+    "B2_blue_492"
+  ],
+  "rgb_source_gsd_m": 0.2,
+  "dataset_s2_gt_gsd_m": 2.5,
+  "dataset_s2_gt_size": [
+    512,
+    512
+  ],
+  "dataset_rgb_input_gsd_m": 1.0,
+  "dataset_rgb_input_size": [
+    128,
+    128
+  ],
+  "dataset_rgb_gt_gsd_m": 0.25,
+  "dataset_rgb_gt_size": [
+    512,
+    512
+  ],
+  "s2_row": 240,
+  "s2_col": 416,
+  "bounds": {
+    "left": 638660.0,
+    "bottom": 5359840.0,
+    "right": 639940.0,
+    "top": 5361120.0
+  },
+  "features": {
+    "ndvi": 0.32282567024230957,
+    "ndwi": -0.3620125353336334,
+    "ndbi": 0.021875519305467606,
+    "texture": 51.239627838134766,
+    "edge_density": 0.36492919921875,
+    "brightness": 0.33612060546875,
+    "nir_mean": 2006.101806640625,
+    "red_mean": 1001.61572265625
+  },
+  "selection_score": 0.4761356594106731
+}

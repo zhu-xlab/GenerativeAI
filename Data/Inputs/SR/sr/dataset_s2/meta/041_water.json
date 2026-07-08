@@ -1,0 +1,57 @@
+{
+  "lat": 5361920.0,
+  "lon": 642980.0,
+  "timestamp": "2021-06-01T00:00:00",
+  "class": "water",
+  "scale": 4,
+  "s2_input_size": [
+    128,
+    128
+  ],
+  "s2_input_gsd_m": 10.0,
+  "s2_rgb_bands_0_based": [
+    3,
+    2,
+    1
+  ],
+  "s2_rgb_bands_name": [
+    "B4_red_665",
+    "B3_green_559",
+    "B2_blue_492"
+  ],
+  "rgb_source_gsd_m": 0.2,
+  "dataset_s2_gt_gsd_m": 2.5,
+  "dataset_s2_gt_size": [
+    512,
+    512
+  ],
+  "dataset_rgb_input_gsd_m": 1.0,
+  "dataset_rgb_input_size": [
+    128,
+    128
+  ],
+  "dataset_rgb_gt_gsd_m": 0.25,
+  "dataset_rgb_gt_size": [
+    512,
+    512
+  ],
+  "s2_row": 96,
+  "s2_col": 784,
+  "bounds": {
+    "left": 642340.0,
+    "bottom": 5361280.0,
+    "right": 643620.0,
+    "top": 5362560.0
+  },
+  "features": {
+    "ndvi": 0.2828410863876343,
+    "ndwi": -0.3073710799217224,
+    "ndbi": 0.002862377557903528,
+    "texture": 60.4077262878418,
+    "edge_density": 0.32763671875,
+    "brightness": 0.3439051011029412,
+    "nir_mean": 2515.83251953125,
+    "red_mean": 1446.486083984375
+  },
+  "selection_score": -0.8212381273157456
+}

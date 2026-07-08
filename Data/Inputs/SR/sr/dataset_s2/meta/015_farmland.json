@@ -1,0 +1,57 @@
+{
+  "lat": 5355840.0,
+  "lon": 640580.0,
+  "timestamp": "2021-06-01T00:00:00",
+  "class": "farmland",
+  "scale": 4,
+  "s2_input_size": [
+    128,
+    128
+  ],
+  "s2_input_gsd_m": 10.0,
+  "s2_rgb_bands_0_based": [
+    3,
+    2,
+    1
+  ],
+  "s2_rgb_bands_name": [
+    "B4_red_665",
+    "B3_green_559",
+    "B2_blue_492"
+  ],
+  "rgb_source_gsd_m": 0.2,
+  "dataset_s2_gt_gsd_m": 2.5,
+  "dataset_s2_gt_size": [
+    512,
+    512
+  ],
+  "dataset_rgb_input_gsd_m": 1.0,
+  "dataset_rgb_input_size": [
+    128,
+    128
+  ],
+  "dataset_rgb_gt_gsd_m": 0.25,
+  "dataset_rgb_gt_size": [
+    512,
+    512
+  ],
+  "s2_row": 704,
+  "s2_col": 544,
+  "bounds": {
+    "left": 639940.0,
+    "bottom": 5355200.0,
+    "right": 641220.0,
+    "top": 5356480.0
+  },
+  "features": {
+    "ndvi": 0.3547167181968689,
+    "ndwi": -0.3604622483253479,
+    "ndbi": -0.04880022257566452,
+    "texture": 53.04008483886719,
+    "edge_density": 0.31903076171875,
+    "brightness": 0.27223546645220587,
+    "nir_mean": 2653.90185546875,
+    "red_mean": 1314.310791015625
+  },
+  "selection_score": -0.17392908942465693
+}
