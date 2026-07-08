@@ -4,7 +4,7 @@ Official benchmark and evaluation repository for:
 
 > **Generative AI in Remote Sensing: A Unified Perspective from Tasks to Foundation Models**  
 > Sirui Wang, Jiang He, Natalia Blasco Andreo, Zhitong Xiong, and Xiao Xiang Zhu  
-> *IEEE Geoscience and Remote Sensing Magazine*, 2026
+> 2026
 
 This repository provides **testing scripts, benchmark data organization, model-specific evaluation folders, and metric calculation code** for remote sensing generative AI models.
 
