@@ -411,7 +411,7 @@ If you use this repository, please cite:
 @article{wang2026generative,
   title   = {Generative AI in Remote Sensing: A Unified Perspective from Tasks to Foundation Models},
   author  = {Wang, Sirui and He, Jiang and Blasco Andreo, Natalia and Xiong, Zhitong and Zhu, Xiao Xiang},
-  journal = {IEEE Geoscience and Remote Sensing Magazine},
+  journal = {arxiv},
   year    = {2026}
 }
 ```
@@ -426,7 +426,8 @@ We thank the authors of the original models, datasets, and open-source libraries
 
 ## Contact
 
-For questions, please open an issue or contact the corresponding author.
-
+For questions, please open an issue or contact the authors.
+**Sirui Wang**  
+Email: sirui.wang@tum.de
 **Xiao Xiang Zhu**  
 Email: xiaoxiang.zhu@tum.de
