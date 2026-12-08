@@ -4,10 +4,10 @@
 <p align="center">2026 · GRSM review paper repository</p>
 
 <p align="center">
-  <a href="https://github.com/zhu-xlab/GenerativeAI"><img src="https://img.shields.io/badge/GitHub-Code-181717?logo=github" alt="Code"></a>
-  <a href="Evaluation/"><img src="https://img.shields.io/badge/Benchmark-3%20tasks-2474a6" alt="Benchmark"></a>
-  <a href="#model-zoo"><img src="https://img.shields.io/badge/Model%20runners-16-287d65" alt="Model runners"></a>
-  <a href="Evaluation/remote_sensing_bibliometrics/"><img src="https://img.shields.io/badge/Bibliometrics-OpenAlex-7865ad" alt="Bibliometrics"></a>
+  <img src="https://img.shields.io/badge/Paper-Coming%20Soon-b31b1b?style=flat-square&logo=arxiv" alt="Paper">
+  <a href="https://huggingface.co/datasets/zhu-xlab/Generative_AI_in_Remote_Sensing">
+    <img src="https://img.shields.io/badge/🤗%20Hugging%20Face-Dataset-FFD21E?style=flat-square" alt="Dataset">
+  </a>
 </p>
 
 <p align="center"><a href="#news">News</a> · <a href="#overview">Overview</a> · <a href="#model-zoo">Model Zoo</a> · <a href="#getting-started">Getting Started</a> · <a href="#evaluation">Evaluation</a> · <a href="#citation">Citation</a></p>
