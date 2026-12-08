@@ -1,0 +1,29 @@
+# Core utilities and SEN2SRLite evaluation.
+numpy
+pandas
+Pillow
+tqdm
+scipy
+opencv-python
+rasterio
+torch
+torchvision
+torchmetrics
+torch-fidelity
+pyiqa
+mlstac
+
+# Optional implementations represented by the M2I/T2I/SR scripts.
+diffusers
+transformers
+accelerate
+safetensors
+einops
+omegaconf
+pytorch-lightning
+tensorflow
+joblib
+scikit-learn
+open-clip-torch
+huggingface-hub
+
