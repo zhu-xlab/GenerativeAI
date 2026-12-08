@@ -1,7 +1,7 @@
 <h1 align="center">Generative AI in Remote Sensing:<br>A Unified Perspective from Tasks to Foundation Models</h1>
 
 <p align="center"><b>Sirui Wang · Jiang He · Natalia Blasco Andreo · Zhitong Xiong · Xiao Xiang Zhu</b></p>
-<p align="center">2026 · Research benchmark and evaluation repository</p>
+<p align="center">2026 · GRSM review paper repository</p>
 
 <p align="center">
   <a href="https://github.com/zhu-xlab/GenerativeAI"><img src="https://img.shields.io/badge/GitHub-Code-181717?logo=github" alt="Code"></a>
