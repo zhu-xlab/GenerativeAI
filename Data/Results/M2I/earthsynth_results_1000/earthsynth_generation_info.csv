@@ -1,3 +1,0 @@
-dataset,version,checkpoint,generation date,inference time,parameter size,output size,seed,device info
-dataset_osm_1000,EarthSynth,/data/sirui/EarthSynth-main/EarthSynth/controlnet,2026-10-13,3.2150 s/image (1000 newly generated),361.279M,512x512,0-999,device=cuda; gpu=NVIDIA RTX 5000 Ada Generation; dtype=torch.float16; cuda=11.8; cuda_capability=8.9
-dataset_earthsynth_1000,EarthSynth,/data/sirui/EarthSynth-main/EarthSynth/controlnet,2026-10-13,3.0396 s/image (1000 newly generated),361.279M,512x512,0-999,device=cuda; gpu=NVIDIA RTX 5000 Ada Generation; dtype=torch.float16; cuda=11.8; cuda_capability=8.9
