@@ -12,7 +12,7 @@
 
 <p align="center"><a href="#news">News</a> · <a href="#overview">Overview</a> · <a href="#model-zoo">Model Zoo</a> · <a href="#getting-started">Getting Started</a> · <a href="#evaluation">Evaluation</a> · <a href="#citation">Citation</a></p>
 
-<p align="center"><img src="assets/figure_02.png" width="100%" alt="Overview of generative AI in remote sensing: EO modalities, tasks, core concepts, foundation models and future trends"></p>
+<p align="center"><img src="figure_02.png" width="100%" alt="Overview of generative AI in remote sensing: EO modalities, tasks, core concepts, foundation models and future trends"></p>
 
 ## News
 
