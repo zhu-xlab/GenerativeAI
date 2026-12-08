@@ -1,0 +1,14 @@
+Database: OpenAlex works.
+Search scope: title and abstract (not full-text or derived keywords).
+Search queries: see query_audit.csv, including public URLs.
+Publication types: article, conference-paper, preprint.
+Publication dates: 2017-01-01 to 2026-10-30.
+Retrieval timestamp (UTC): 2026-10-30T03:32:50+00:00.
+Counting: group_by publication_year; counts are OpenAlex candidate records.
+NOT manually screened. May include false positives and miss papers without matching words.
+Task categories overlap; do not sum columns or rows as unique-paper totals.
+Article/preprint duplicates may exist; database coverage and records can change.
+Manually review screening_sample.csv and revise search expressions before publication.
+The 2026 publication year is INCOMPLETE; do not plot as a full-year trend.
+For a systematic review, retrieve/deduplicate full candidate corpus and apply documented inclusion rules.
+Error count: 0. Failed cells are NA, never zero.

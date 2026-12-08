@@ -1,0 +1,11 @@
+﻿Category,Task,Mode,Total,2017,2018,2019,2020,2021,2022,2023,2024,2025,2026
+Image Editing and Manipulation,Denoise,generative,324,0,1,1,1,6,5,23,69,118,100
+Image Editing and Manipulation,Inpainting,generative,96,2,2,1,5,7,12,8,12,26,21
+Image Editing and Manipulation,Super-resolution,generative,656,0,3,23,34,45,51,90,95,156,159
+Image Editing and Manipulation,Cloud removal,generative,177,2,5,7,12,12,17,15,27,49,31
+Data Fusion and Integration,SAR to Multispectral,generative,81,0,2,3,2,7,10,4,16,14,23
+Data Fusion and Integration,Multispectral to hyperspectral,generative,15,0,0,0,0,1,0,3,3,4,4
+Data Fusion and Integration,Time-Series Data Generation,generative,0,0,0,0,0,0,0,0,0,0,0
+Image Generation,Synthetic Anomaly Generation,generative,2,0,0,0,0,0,0,1,0,0,1
+Image Generation,Segmentation to image,generative,9,0,0,0,1,1,0,2,0,3,2
+Image Generation,Text to image,generative,33,0,0,2,0,1,0,4,6,8,12

@@ -1,1 +1,0 @@
-the bridge which is responsible for the communication between two sides of the bridge only has sporadic vehicles

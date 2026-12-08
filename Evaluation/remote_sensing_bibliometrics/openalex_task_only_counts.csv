@@ -1,0 +1,11 @@
+﻿Category,Task,Mode,Total,2017,2018,2019,2020,2021,2022,2023,2024,2025,2026
+Image Editing and Manipulation,Denoise,task_only,1834,67,74,87,97,106,110,213,298,419,363
+Image Editing and Manipulation,Inpainting,task_only,619,21,26,30,47,48,60,49,91,115,132
+Image Editing and Manipulation,Super-resolution,task_only,2998,77,122,168,201,240,264,363,428,601,534
+Image Editing and Manipulation,Cloud removal,task_only,884,29,51,66,58,70,76,89,120,172,153
+Data Fusion and Integration,SAR to Multispectral,task_only,115,0,3,3,3,9,15,7,23,21,31
+Data Fusion and Integration,Multispectral to hyperspectral,task_only,118,2,4,3,1,5,9,10,20,31,33
+Data Fusion and Integration,Time-Series Data Generation,task_only,12,2,3,0,1,0,1,1,2,2,0
+Image Generation,Synthetic Anomaly Generation,task_only,3,0,0,0,0,0,0,1,0,0,2
+Image Generation,Segmentation to image,task_only,10,0,0,0,1,1,0,2,0,3,3
+Image Generation,Text to image,task_only,77,0,0,2,2,1,1,8,11,22,30
